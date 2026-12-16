@@ -43,10 +43,21 @@ author_profile: true
 <div class="pub pub--prelim">
   <a class="pub__thumb" href="{{ base_path }}/research/#cgm"><img src="{{ base_path }}/images/research/cgm_hlqso_nebulae.jpg" alt="Lyman-alpha nebulae around hyperluminous QSOs" loading="lazy"></a>
   <div class="pub__main">
-    <div class="pub__title">The Hosting Environment of Active Galaxies at Redshift 2&ndash;3. I. The Nature of the Extended Ly&alpha; Nebulae around AGNs<span class="badge prelim">To be submitted</span></div>
+    <div class="pub__title">KBSS: The CGM of AGN Host Galaxies at z ~ 2&ndash;3. I. Sample, Observations and the Ly&alpha; Nebulae<span class="badge prelim">To be submitted</span></div>
     <div class="pub__authors"><b>Y. Ding</b>, C. C. Steidel, F. A. Harrison, et al.</div>
     <div class="pub__venue">in prep.</div>
-    <div class="pub__summary">Keck/KCWI and MOSFIRE spectroscopy of 55 KBSS AGN at z ~ 2&ndash;3, spanning about 8 magnitudes in luminosity. Ly&alpha; nebular luminosity scales sublinearly with AGN power, and Ly&alpha; is broader than the Balmer lines in faint AGN. Both point to dense neutral clumps in the CGM. Type-2 nebulae suggest an obscured, gas-rich phase. <i>Preliminary results, subject to change.</i></div>
+    <div class="pub__summary">Keck/KCWI integral-field spectroscopy of Ly&alpha; around 55 KBSS AGN at z ~ 2&ndash;3, spanning about 10 magnitudes in brightness, with systemic redshifts from CO and Keck/MOSFIRE. Extended Ly&alpha; surrounds every hyperluminous QSO and type-2 AGN and about 12 of 21 faint broad-line AGN. Nebular luminosity scales as L<sub>i</sub><sup>0.37</sup>, and type-2 nebulae are brighter and more compact than those of faint type-1s. <i>Preliminary results, subject to change.</i></div>
+    <a class="btn-pill" href="{{ base_path }}/research/#cgm">Preliminary results</a>
+  </div>
+</div>
+
+<div class="pub pub--prelim">
+  <a class="pub__thumb" href="{{ base_path }}/research/#cgm"><img src="{{ base_path }}/images/research/cgm_clump_model.jpg" alt="Schematic of the clump-population photoionization model" loading="lazy"></a>
+  <div class="pub__main">
+    <div class="pub__title">KBSS: The CGM of AGN Host Galaxies at z ~ 2&ndash;3. II. The Nature of Extended Ly&alpha; Nebulae<span class="badge prelim">To be submitted</span></div>
+    <div class="pub__authors"><b>Y. Ding</b>, C. C. Steidel, F. A. Harrison, et al.</div>
+    <div class="pub__venue">in prep.</div>
+    <div class="pub__summary">Photoionization and Ly&alpha; radiative-transfer models of the Paper I nebulae. The shallow luminosity scaling requires dense, over-pressured cool clumps; faint AGN Ly&alpha; is broadened and redshifted by scattering in compact outflowing gas; and type-2 nebulae favor an obscured, gas-rich evolutionary phase over orientation alone. <i>Preliminary results, subject to change.</i></div>
     <a class="btn-pill" href="{{ base_path }}/research/#cgm">Preliminary results</a>
   </div>
 </div>

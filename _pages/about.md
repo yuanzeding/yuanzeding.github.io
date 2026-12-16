@@ -27,9 +27,9 @@ Alongside the science, I work on the tools behind it. Building on the foundation
 <a class="feature card" href="{{ base_path }}/research/#cgm">
   <div class="feature__img"><img src="{{ base_path }}/images/research/cgm_hlqso_nebulae.jpg" alt="Lyman-alpha nebulae around hyperluminous QSOs" loading="lazy"></div>
   <div class="card__body">
-    <div class="card__label"><span class="status prelim">Preliminary</span> &nbsp;About to be submitted</div>
-    <div class="card__title">The nature of the extended Ly&alpha; nebulae around AGN at z ~ 2&ndash;3</div>
-    <p class="card__text">KCWI finds extended Ly&alpha; around nearly every AGN in the sample, yet nebular luminosity rises only ~15&times; while AGN ionizing output rises 1000&times;. In faint AGN, Ly&alpha; is broader and redder than the Balmer lines, pointing to resonant scattering by dense neutral clumps. Type-2 AGN have brighter, more compact nebulae, which favors a gas-rich evolutionary phase over orientation alone. <i>These results are preliminary.</i></p>
+    <div class="card__label"><span class="status prelim">Preliminary</span> &nbsp;Papers I &amp; II about to be submitted</div>
+    <div class="card__title">The CGM of AGN host galaxies at z ~ 2&ndash;3</div>
+    <p class="card__text">Across 55 KBSS AGN spanning ~10 magnitudes in brightness, KCWI finds extended Ly&alpha; around every hyperluminous QSO and type-2 AGN and around most faint broad-line AGN. Nebular luminosity rises only ~13&times; while ionizing output rises 1000&times;, which in a clump-population model requires dense, over-pressured cool clumps. In faint AGN, Ly&alpha; is broader and redder than H&alpha;, tracing scattering by compact gas flowing out near the nucleus. Type-2 nebulae are brighter, more compact and AGN-centered, which favors a gas-rich evolutionary phase over orientation alone. <i>These results are preliminary.</i></p>
   </div>
 </a>
 </div>
