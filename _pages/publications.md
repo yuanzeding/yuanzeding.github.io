@@ -14,18 +14,18 @@ author_profile: true
   <div class="pub-top__text">
     <p>{{ pubs | size }} refereed papers, {{ firsts | size }} of them first-author, spanning X-ray studies of accreting black holes and neutron stars to integral-field spectroscopy of AGN hosts and their circumgalactic gas. Below are my first-author papers with a key figure from each, followed by papers I contributed to.</p>
     <p>
-      <a class="btn-pill" href="{{ cit.scholar_url }}">Google Scholar</a>
+      <a class="btn-pill" href="https://scholar.google.com/citations?user=H1eVXSQAAAAJ&amp;hl=en">Google Scholar</a>
       <a class="btn-pill" href="https://ui.adsabs.harvard.edu/search/q=orcid%3A%220000-0002-5770-2666%22&amp;sort=date%20desc%2C%20bibcode%20desc&amp;p_=0">NASA ADS</a>
       <a class="btn-pill alt" href="https://orcid.org/0000-0002-5770-2666">ORCID</a>
     </p>
   </div>
   <div class="gs">
-    <div class="gs__head"><span class="gs__title">Cited by</span><a class="gs__link" href="{{ cit.scholar_url }}">VIEW ALL</a></div>
+    <div class="gs__head"><span class="gs__title">Cited by</span><a class="gs__link" href="{{ cit.view_url }}">VIEW ALL</a></div>
     <table class="gs__table">
-      <tr><th></th><th>All</th><th>{{ cit.since_label }}</th></tr>
-      <tr><td>Citations</td><td>{{ cit.total }}</td><td>{{ cit.total_since }}</td></tr>
-      <tr><td>h-index</td><td>{{ cit.h_index }}</td><td>{{ cit.h_index_since }}</td></tr>
-      <tr><td>i10-index</td><td>{{ cit.i10_index }}</td><td>{{ cit.i10_index_since }}</td></tr>
+      <tr><th></th><th>All</th>{% if cit.label_second %}<th>{{ cit.label_second }}</th>{% endif %}</tr>
+      <tr><td>Citations</td><td>{{ cit.total }}</td>{% if cit.label_second %}<td>{{ cit.total_second }}</td>{% endif %}</tr>
+      <tr><td>h-index</td><td>{{ cit.h_index }}</td>{% if cit.label_second %}<td>{{ cit.h_index_second }}</td>{% endif %}</tr>
+      <tr><td>i10-index</td><td>{{ cit.i10_index }}</td>{% if cit.label_second %}<td>{{ cit.i10_index_second }}</td>{% endif %}</tr>
     </table>
     <div class="gs__chart">
       <div class="gs__plot">
@@ -34,7 +34,7 @@ author_profile: true
       </div>
       <div class="gs__axis"><span>{{ cit.axis_max }}</span><span>{{ cit.axis_max | times: 3 | divided_by: 4 }}</span><span>{{ cit.axis_max | divided_by: 2 }}</span><span>{{ cit.axis_max | divided_by: 4 }}</span><span>0</span></div>
     </div>
-    <div class="gs__foot">Google Scholar &middot; {{ cit.as_of }}</div>
+    <div class="gs__foot">{{ cit.source }} &middot; {{ cit.as_of }}</div>
   </div>
 </div>
 

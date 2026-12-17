@@ -1,15 +1,19 @@
-# Google Scholar-style citation summary for the Publications page.
-# Update these numbers by hand from Google Scholar (per-year counts read off the
-# Scholar bar chart; they should add up to `total`).
+# Citation summary for the Publications page, from the SciX (NASA ADS) API.
+# Updated automatically every week by .github/workflows/update-citations.yml
+# (scripts/update_citations.py). Hand edits are overwritten on the next run.
+# The values below are the last Google Scholar numbers, kept until the first
+# SciX run replaces them.
+source: "Google Scholar"
 as_of: "Nov 2026"
-scholar_url: "https://scholar.google.com/citations?user=H1eVXSQAAAAJ&hl=en"
+scix_query: 'orcid:"0000-0002-5770-2666"'
+view_url: "https://scholar.google.com/citations?user=H1eVXSQAAAAJ&hl=en"
 total: 238
-since_label: "Since 2021"
-total_since: 238
 h_index: 9
-h_index_since: 9
 i10_index: 9
-i10_index_since: 9
+label_second: "Since 2021"
+total_second: 238
+h_index_second: 9
+i10_index_second: 9
 axis_max: 100            # top of the bar-chart axis
 per_year:
   - { year: 2021, count: 1 }
