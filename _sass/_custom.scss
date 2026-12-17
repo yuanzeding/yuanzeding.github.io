@@ -694,3 +694,21 @@ p.note,
   .interest__body h2 { margin-top: 0.1em; }
   .interest__body p { font-size: 0.95em; }
 }
+
+/* text with a small figure beside it, inside an interest block */
+.interest__split {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2em;
+  > div { flex: 1; }
+}
+.interest__figure {
+  flex: 0 0 170px;
+  margin: 0;
+  img { width: 100%; height: auto; display: block; }
+  figcaption { font-family: $global-font-family; font-size: 0.68em; color: #777; line-height: 1.4; margin-top: 0.4em; }
+}
+@media (max-width: 600px) {
+  .interest__split { flex-direction: column; }
+  .interest__figure { flex-basis: auto; width: 60%; align-self: center; }
+}
