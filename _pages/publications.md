@@ -38,6 +38,24 @@ author_profile: true
   </div>
 </div>
 
+{% if site.data.preprints %}
+<h2>Under review</h2>
+
+{% for p in site.data.preprints %}
+<div class="pub">
+  {% if p.image %}<a class="pub__thumb" href="https://arxiv.org/abs/{{ p.arxiv }}"><img src="{{ base_path }}{{ p.image }}" alt="Figure from {{ p.title | strip_html }}" loading="lazy"></a>{% endif %}
+  <div class="pub__main">
+    <div class="pub__title">{{ p.title }}<span class="badge prelim">{{ p.status }}</span></div>
+    <div class="pub__authors">{{ p.authors }}</div>
+    <div class="pub__venue">{{ p.year }}, arXiv:{{ p.arxiv }}</div>
+    {% if p.summary %}<div class="pub__summary">{{ p.summary }}</div>{% endif %}
+    <a class="btn-pill" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>
+    <a class="btn-pill alt" href="https://ui.adsabs.harvard.edu/abs/arXiv:{{ p.arxiv }}">ADS</a>
+  </div>
+</div>
+{% endfor %}
+{% endif %}
+
 <h2>In preparation</h2>
 
 <div class="pub pub--prelim">

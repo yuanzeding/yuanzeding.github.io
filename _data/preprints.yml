@@ -1,0 +1,13 @@
+# Submitted papers that are not yet published, shown under "Under review" on
+# the Publications page. They are not counted as refereed papers. Once a paper
+# is published, move it to _data/publications.yml (journal, ref, doi) and
+# delete it here; the weekly SciX run lists refereed papers missing from
+# publications.yml as a reminder.
+
+- title: "The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at z = 2.9088: Implications for Giant Spiral Formation at Cosmic Noon"
+  authors: "I. Cheng, C. C. Steidel, <b>Y. Ding</b>, R. Marques-Chaves, Z. Zhuang, D. Schaerer, N. A. Reddy"
+  year: 2026
+  arxiv: "2612.00144"
+  status: "Under review"
+  image: "/images/research/gws_cc50_jwst.jpg"
+  summary: "A massive (M<sub>&#9733;</sub> ~ 10<sup>11</sup> M<sub>&#9737;</sub>) star-forming galaxy at z = 2.9 with a well-developed grand-design barred spiral, a ~10 kpc disk in ordered rotation (V/&sigma; ~ 7) and a broad-line AGN (M<sub>BH</sub> ~ 10<sup>8.8</sup> M<sub>&#9737;</sub>) with coronal lines and outflows. Keck/KCWI suggests its circumgalactic gas is photoionized by the AGN, with little Ly&alpha; scattering. Its overdense environment and companions point to how such giant spirals assembled so early."
