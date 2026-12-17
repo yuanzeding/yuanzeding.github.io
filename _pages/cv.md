@@ -7,14 +7,13 @@ redirect_from:
   - /resume
 ---
 
-<h2>Employment</h2>  
-* Caltech C Fellow, California Institute of Technology, Department of Physics, Mathematics and Astronomy, 2022-
-
-
 <h2>Education</h2>  
 * Ph.D., Physics, California Institute of Technology, expected June 2028
 * M.S., Physics, California Institute of Technology, June 2025
 * B.S., Physics, Wuhan University, 2022
+
+<h2>Honors and Awards</h2>
+* Caltech C Fellowship (first-year graduate fellowship), California Institute of Technology, 2022&ndash;23
 
 <h2>Teaching</h2>
 * Teaching Assistant, Ph 77 (Advanced Physics Laboratory), California Institute of Technology, Winter 2025&ndash;26
