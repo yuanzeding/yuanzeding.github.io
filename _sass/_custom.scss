@@ -188,6 +188,18 @@ a.card:hover,
   }
 }
 
+/* ---------- solid button (e.g. "Download full CV") ---------- */
+
+.btn-pill.solid {
+  background: $accent;
+  color: #fff !important;
+  font-size: 0.85em;
+  padding: 0.45em 1.1em;
+  &:hover { background: darken($accent, 8%); }
+}
+
+.cv-callout p { margin-bottom: 0.6em; }
+
 /* ---------- callout ---------- */
 
 .callout {
