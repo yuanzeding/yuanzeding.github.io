@@ -50,15 +50,7 @@ author_profile: true
   <div class="interest__icon">&#9786;</div>
   <div class="interest__body">
     <h2>A desktop mascot for Claude Code</h2>
-    <div class="interest__split">
-      <div>
-        <p>Together with Claude, I have been tuning a small desktop companion for <b>Claude Code</b>: <a href="https://github.com/yuanzeding/claude-mascot">claude-mascot</a>. An animated character sits in an always-on-top window and changes pose with what Claude is doing: thinking, reading files, editing, running commands, searching the web, compacting its context, hitting an error, or waiting for me.</p>
-        <p>Its speech bubble shows the 5-hour and weekly plan usage and the size of the current context. It also sends a notification when a session finishes, needs my input, or has grown large enough that it is time to hand off to a fresh one. It works even when Claude Code runs on a remote server over ssh. It is written in Python (Claude Code hooks plus a small pywebview window) and developed on macOS. A fan project, not affiliated with Anthropic.</p>
-      </div>
-      <figure class="interest__figure">
-        <img src="{{ base_path }}/images/personal/claude_mascot.png" alt="Chibi mascot character pointing up at a speech bubble that shows context size and plan usage" loading="lazy">
-        <figcaption>The default chibi character and its usage bubble. Art from Claude大小姐的日记本 (opsCar), character design by ZipZipPipe, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</figcaption>
-      </figure>
-    </div>
+    <p>Together with Claude, I have been tuning a small desktop companion for <b>Claude Code</b>: <a href="https://github.com/yuanzeding/claude-mascot">claude-mascot</a>. An animated character sits in an always-on-top window and changes pose with what Claude is doing: thinking, reading files, editing, running commands, searching the web, compacting its context, hitting an error, or waiting for me.</p>
+    <p>Its speech bubble shows the 5-hour and weekly plan usage and the size of the current context. It also sends a notification when a session finishes, needs my input, or has grown large enough that it is time to hand off to a fresh one. It works even when Claude Code runs on a remote server over ssh. It is written in Python (Claude Code hooks plus a small pywebview window) and developed on macOS. A fan project, not affiliated with Anthropic.</p>
   </div>
 </div>
