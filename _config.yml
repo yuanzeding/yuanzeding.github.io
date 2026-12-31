@@ -22,11 +22,11 @@ read_more                : "disabled" # if enabled, adds "Read more" links to ex
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
   provider               : "giscus" # false (default), "giscus", "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  giscus: # blog comments stored in GitHub Discussions; stays hidden until category_id is set (see https://giscus.app)
+  giscus: # blog comments stored in GitHub Discussions (settings from https://giscus.app)
     repo                 : "yuanzeding/yuanzeding.github.io"
     repo_id              : "R_kgDOICoG2A"
     category             : "Announcements"
-    category_id          : # "DIC_..." from giscus.app
+    category_id          : "DIC_kwDOICoG2M4DO0FV"
   disqus:
     shortname            :
   discourse:
