@@ -8,7 +8,7 @@
     <section id="disqus_thread"></section>
   {% when "giscus" %}
     <h4 class="page__comments-title">{{ comments_label }}</h4>
-    <p class="small">Sign in with a GitHub account to leave a comment.</p>
+    <p>Sign in with GitHub to comment below. No GitHub account? <a href="mailto:{{ site.author.email }}?subject={{ page.title | prepend: 'Comment on: ' | url_encode | replace: '+', '%20' }}">Email me your comment</a> instead, and tell me if I may post it here and under what name.</p>
     <script src="https://giscus.app/client.js"
       data-repo="{{ site.comments.giscus.repo }}"
       data-repo-id="{{ site.comments.giscus.repo_id }}"
