@@ -69,7 +69,13 @@ layout: default
       {% include post_pagination.html %}
     </div>
 
-    {% if site.comments.provider and page.comments %}
+    {% comment %} Blog posts only; giscus also needs its category_id {% endcomment %}
+    {% assign show_comments = false %}
+    {% if site.comments.provider and page.comments and page.collection == "posts" %}
+      {% assign show_comments = true %}
+      {% if site.comments.provider == "giscus" and site.comments.giscus.category_id == nil %}{% assign show_comments = false %}{% endif %}
+    {% endif %}
+    {% if show_comments %}
       {% include comments.html %}
     {% endif %}
   </article>
