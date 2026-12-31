@@ -83,6 +83,12 @@ Alongside the science, I work on the tools behind it. Building on the foundation
 
 <p><a class="btn-pill" href="{{ base_path }}/publications/">All publications</a> <a class="btn-pill alt" href="{{ base_path }}/research/">Research details</a> <a class="btn-pill" href="{{ base_path }}/files/cv-yzding.pdf">CV (PDF)</a></p>
 
+## From the blog
+
+{% include post-cards.html limit=2 %}
+
+<p><a class="btn-pill" href="{{ base_path }}/blog/">All posts</a></p>
+
 ## Teaching &amp; mentoring
 
 <div class="card-grid card-grid--2">

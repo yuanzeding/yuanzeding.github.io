@@ -1,0 +1,13 @@
+{% comment %} Blog posts as cards, newest first. Optional: limit=N {% endcomment %}
+{% assign card_limit = include.limit | default: site.posts.size %}
+<div class="card-grid post-cards">
+{% for post in site.posts limit: card_limit %}
+  <a class="card card__link" href="{{ base_path }}{{ post.url }}">
+    <div class="card__body">
+      <div class="card__label">{{ post.date | date: "%b %-d, %Y" }}</div>
+      <div class="card__title">{{ post.title }}</div>
+      <p class="card__text">{{ post.excerpt | strip_html | strip_newlines }}</p>
+    </div>
+  </a>
+{% endfor %}
+</div>

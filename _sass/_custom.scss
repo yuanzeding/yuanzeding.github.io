@@ -156,6 +156,9 @@ a.card:hover,
   @media (max-width: 600px) { grid-template-columns: 1fr; }
 }
 
+/* blog posts: one full-width card per row */
+.card-grid.post-cards { grid-template-columns: 1fr; }
+
 /* ---------- news timeline ---------- */
 
 .news {
